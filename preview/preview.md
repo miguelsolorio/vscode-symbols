@@ -249,6 +249,7 @@ You can choose which icons to use from the [Library](https://www.figma.com/file/
 | markdown              | ![markdown](files/markdown.png)                             |
 | maven                 | ![maven](files/maven.png)                                   |
 | mdx                   | ![mdx](files/mdx.png)                                       |
+| mermaid               | ![mermaid](files/mermaid.png)                               |
 | minecraft             | ![minecraft](files/minecraft.png)                           |
 | mongo                 | ![mongo](files/mongo.png)                                   |
 | moon                  | ![moon](files/moon.png)                                     |
