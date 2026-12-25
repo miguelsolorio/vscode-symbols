@@ -16,6 +16,7 @@ You can choose which icons to use from the [Library](https://www.figma.com/file/
 | audio                 | ![audio](files/audio.png)                                   |
 | babel                 | ![babel](files/babel.png)                                   |
 | biome                 | ![biome](files/biome.png)                                   |
+| blood                 | ![blood](files/blood.png)                                   |
 | brackets-blue         | ![brackets-blue](files/brackets-blue.png)                   |
 | brackets-gray         | ![brackets-gray](files/brackets-gray.png)                   |
 | brackets-green        | ![brackets-green](files/brackets-green.png)                 |
