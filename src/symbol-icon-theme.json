@@ -452,7 +452,8 @@
 		"photoshop": { "iconPath": "./icons/files/photoshop.svg" },
 		"illustrator": { "iconPath": "./icons/files/illustrator.svg" },
 		"caddy": { "iconPath": "./icons/files/caddy.svg" },
-		"readme": { "iconPath": "./icons/files/readme.svg" }
+		"readme": { "iconPath": "./icons/files/readme.svg" },
+		"blood": { "iconPath": "./icons/files/blood.svg" }
 	},
 
 	"fileExtensions": {
@@ -900,7 +901,8 @@
 		"psd": "photoshop",
 		"psb": "photoshop",
 		"ai": "illustrator",
-		"class": "java-class"
+		"class": "java-class",
+		"blood": "blood"
 	},
 
 	"fileNames": {
@@ -1814,7 +1816,8 @@
 		"gdscene": "clapper",
 		"gdshader": "gdshader",
 		"gdscript": "gdscript",
-		"gdresource": "resource"
+		"gdresource": "resource",
+		"blood": "blood"
 	},
 
 	"folderNames": {
